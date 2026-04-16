@@ -4,12 +4,12 @@
   "license_key_hint": "如未分配授权码，请把机器码发给管理员。",
   "licenses": [
     {
-      "customer": "示例用户A",
-      "machine_code": "AAAA1111-BBBB2222-CCCC3333-DDDD4444-EEEE5555",
+      "customer": "bigbig",
+      "machine_code": "3B1BC0FB-052BA51E-902B8D8D-263B6E39-7B085FEE",
       "license_key_sha256": "",
       "status": "active",
-      "expire_at": "2026-12-31 23:59:59",
-      "remark": "示例"
+      "expire_at": "2036-12-31 23:59:59",
+      "remark": "本机测试"
     }
   ],
   "revoked_machine_codes": []
