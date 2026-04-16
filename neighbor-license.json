@@ -1,0 +1,16 @@
+{
+  "service_enabled": true,
+  "notice": "授权正常",
+  "license_key_hint": "如未分配授权码，请把机器码发给管理员。",
+  "licenses": [
+    {
+      "customer": "示例用户A",
+      "machine_code": "AAAA1111-BBBB2222-CCCC3333-DDDD4444-EEEE5555",
+      "license_key_sha256": "",
+      "status": "active",
+      "expire_at": "2026-12-31 23:59:59",
+      "remark": "示例"
+    }
+  ],
+  "revoked_machine_codes": []
+}
