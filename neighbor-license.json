@@ -10,6 +10,14 @@
       "status": "active",
       "expire_at": "2036-12-31 23:59:59",
       "remark": "本机测试"
+    },
+    {
+      "customer": "MR.dong",
+      "machine_code": "FD747212-92199ABA-12BEA4AA-D48714CC-0E6834DD",
+      "license_key_sha256": "",
+      "status": "active",
+      "expire_at": "2036-12-31 23:59:59",
+      "remark": "第二台机器授权"
     }
   ],
   "revoked_machine_codes": []
